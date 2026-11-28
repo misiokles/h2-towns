@@ -1,33 +1,27 @@
 {
-	"h2waquentin" :
-	{
+	"h2waquentin" : {
 		"class" : "h2warlock",
 
-        "texts" :
-		{
+		"texts" : {
 			"name" : "昆汀",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在进攻术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：进攻术",
 				"name" : "进攻术"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/8Quentin/spec-small.bmp",
 			"specialtyLarge" : "warlock/heroes/8Quentin/spec-large.bmp",
 			"large" : "warlock/heroes/8Quentin/HPL087OV.bmp",
 			"small" : "warlock/heroes/8Quentin/HPS087OV.bmp"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,16 +49,16 @@
 				"skill" : "offence"
 			}
 		],
-		
-		"specialty": {
-			"bonuses": {
-				"offence": {
-					"targetSourceType": "SECONDARY_SKILL",
-					"type": "PERCENTAGE_DAMAGE_BOOST",
+
+		"specialty" : {
+			"bonuses" : {
+				"offence" : {
+					"targetSourceType" : "SECONDARY_SKILL",
+					"type" : "PERCENTAGE_DAMAGE_BOOST",
 					"subtype" : "damageTypeMelee",
-					"val": 5,
-					"valueType": "PERCENT_TO_BASE",
-					"updater": "TIMES_HERO_LEVEL"
+					"val" : 5,
+					"valueType" : "PERCENT_TO_BASE",
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		}

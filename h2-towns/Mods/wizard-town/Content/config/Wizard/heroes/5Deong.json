@@ -1,24 +1,32 @@
 {
-	"h2wideong" :
-	{
+	"h2wideong" : {
 		"class" : "h2wiMight",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "Wizard/heroes/5Deong/s-spec37.bmp",
 			"specialtyLarge" : "Wizard/heroes/5Deong/spec37.bmp",
 			"large" : "Wizard/heroes/5Deong/HPL036AL.bmp",
 			"small" : "Wizard/heroes/5Deong/HPS036AL.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "h2wilv1", "min" : 9, "max" : 15 },
-			{ "creature" : "h2wilv2", "min" :  6, "max" :  9 },
-			{ "creature" : "h2wilv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "h2wilv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "h2wilv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "h2wilv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[       
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -28,23 +36,20 @@
 				"skill" : "resistance"
 			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "德昂",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到5级以后提高大雕或高级大雕的攻击力与防御力。",
-                "tooltip" : "大雕",
-                "name" : "大雕"
+				"tooltip" : "大雕",
+				"name" : "大雕"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"meteorShower"
 		],
 		"specialty" : {
-		"creature" : "h2wilv5"
+			"creature" : "h2wilv5"
+		}
 	}
-  }
 }

@@ -1,52 +1,64 @@
 {
-	"h2sosharena" :
-	{
+	"h2sosharena" : {
 		"class" : "h2soMight",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "Sorceress/heroes/16Sharena/s-spec32.bmp",
 			"specialtyLarge" : "Sorceress/heroes/16Sharena/spec32.bmp",
 			"large" : "Sorceress/heroes/16Sharena/HPL031DR.bmp",
 			"small" : "Sorceress/heroes/16Sharena/HPS031DR.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "h2solv1", "min" : 9, "max" : 15 },
-			{ "creature" : "h2solv2", "min" :  6, "max" :  9 },
-			{ "creature" : "h2solv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "h2solv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "h2solv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "h2solv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills":
-		[
-			{ "skill" : "diplomacy", "level": "basic" },
-			{ "skill" : "logistics", "level": "basic" }
+		"skills" : [
+			{
+				"skill" : "diplomacy",
+				"level" : "basic"
+			},
+			{
+				"skill" : "logistics",
+				"level" : "basic"
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "莎伦娜",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "每升20级，野外生物加入的概率提高5%。",
 				"tooltip" : "征兵术",
 				"name" : "征兵术"
 			}
 		},
-		"spellbook" :
-		[
-		    "viewEarth"
+		"spellbook" : [
+			"viewEarth"
 		],
-		"specialty" : 
-		{
-			"bonuses" : 
-			{
-				"diplomacy" :
-				{
+		"specialty" : {
+			"bonuses" : {
+				"diplomacy" : {
 					"targetSourceType" : "SECONDARY_SKILL",
 					"type" : "WANDERING_CREATURES_JOIN_BONUS",
 					"val" : 5,
-					"updater" : {"type": "GROWS_WITH_LEVEL", "valPer20": 5, "stepSize": 1},
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 5,
+						"stepSize" : 1
+					},
 					"valueType" : "PERCENT_TO_BASE"
 				}
 			}

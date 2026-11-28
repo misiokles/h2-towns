@@ -1,25 +1,23 @@
 {
 	"name" : "h2deMagic",
 	"description" : "Dervish town",
-	"author": "menzhiyuan",
+	"author" : "menzhiyuan",
 	"version" : "0.1",
-	"contact": "https://vk.com/",
+	"contact" : "https://vk.com/",
 	"modType" : "Town",
-	"language": "chinese",
+	"language" : "chinese",
 	"chinese" : {
 		"name" : "苦修士",
 		"description" : "新城镇苦修士。"
 	},
-	"factions" :
-	[
+	"factions" : [
 		"config/Dervish/town/buildings.json",
 		"config/Dervish/town/faction.json",
 		"config/Dervish/town/puzzle.json",
 		"config/Dervish/town/siege.json",
 		"config/Dervish/town/structures.json"
 	],
-    "creatures" :
-    [
+	"creatures" : [
 		"config/Dervish/creatures/lv1.json",
 		"config/Dervish/creatures/lv1up.json",
 		"config/Dervish/creatures/lv2.json",
@@ -35,14 +33,12 @@
 		"config/Dervish/creatures/lv7.json",
 		"config/Dervish/creatures/lv7up.json",
 		"config/Dervish/creatures/commander.json"
-    ],
-	"heroClasses" :
-	[
+	],
+	"heroClasses" : [
 		"config/Dervish/classes/h2deMagic.json",
 		"config/Dervish/classes/h2deMight.json"
-	 ],
-    "heroes" :
-    [
+	],
+	"heroes" : [
 		"config/Dervish/heroes/1Joseph.json",
 		"config/Dervish/heroes/2Adrian.json",
 		"config/Dervish/heroes/3Hilika.json",
@@ -59,13 +55,11 @@
 		"config/Dervish/heroes/14Timur.json",
 		"config/Dervish/heroes/15Iser.json",
 		"config/Dervish/heroes/16Decken.json"
-    ],
-    "objects" :
-    [
+	],
+	"objects" : [
 		"config/Dervish/dwellings.json"
-    ],
-	"spells":
-	[
+	],
+	"spells" : [
 		"config/Dervish/spells/cas07eff.json"
 	]
 }

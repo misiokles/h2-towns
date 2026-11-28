@@ -1,33 +1,27 @@
 {
-	"h2wavigo" :
-	{
+	"h2wavigo" : {
 		"class" : "h2warlock",
 
-        "texts" :
-		{
+		"texts" : {
 			"name" : "维戈",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到1级以后提高半人马与高级半人马的攻击力与防御力。",
 				"tooltip" : "半人马",
 				"name" : "半人马"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/9Vigo/s-spec89.bmp",
 			"specialtyLarge" : "warlock/heroes/9Vigo/spec89.bmp",
 			"large" : "warlock/heroes/9Vigo/HPL088WL.bmp",
 			"small" : "warlock/heroes/9Vigo/HPS088WL.bmp"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,7 +49,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "h2centaur"
 		}

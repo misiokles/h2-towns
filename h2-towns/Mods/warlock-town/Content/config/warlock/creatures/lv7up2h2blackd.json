@@ -1,188 +1,294 @@
 {
-	"h2blackd":
-	{
-		"advMapAmount" :
-		{
+	"h2blackd" : {
+		"advMapAmount" : {
 			"max" : 8,
 			"min" : 3
 		},
 		"faction" : "warlock",
 		"aiValue" : 9000,
 		"attack" : 28,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 6000,
 			"sulfur" : 2
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 50,
 			"min" : 25
 		},
 		"defense" : 28,
 		"fightValue" : 7635,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "warlock/battle/CR209.DEF",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "warlock/map/lilblack.def",
 			"iconSmall" : "warlock/iconsSmall/CPrS210F.bmp",
 			"iconLarge" : "warlock/iconsBig/CPrL210B.bmp",
-			"timeBetweenFidgets" : 1,
+			"timeBetweenFidgets" : 1
 		},
 		"doubleWide" : true,
 		"growth" : 1,
 		"hitPoints" : 300,
 		"level" : 7,
-		"name" : { "plural" : "黑龙", "singular" : "黑龙" },
-		"sound" :
-		{
-			"attack": "BKDRATTK.wav",
-			"defend": "BKDRDFND.wav",
-			"killed": "BKDRKILL.wav",
-			"move": "BKDRMOVE.wav",
-			"wince": "BKDRWNCE.wav"
+		"name" : {
+			"plural" : "黑龙",
+			"singular" : "黑龙"
+		},
+		"sound" : {
+			"attack" : "BKDRATTK.wav",
+			"defend" : "BKDRDFND.wav",
+			"killed" : "BKDRKILL.wav",
+			"move" : "BKDRMOVE.wav",
+			"wince" : "BKDRWNCE.wav"
 		},
 		"speed" : 18,
-		"abilities":
-		{
-			"canFly" : 
-			{	
-			
-			    "type" : "FLYING"	
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			},
-			"magicResistance" :
-			{
+			"magicResistance" : {
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "spellSchool.any",
 				"val" : 30
 			},
-			"spellResistAura" :
-			{
+			"spellResistAura" : {
 				"type" : "SPELL_RESISTANCE_AURA",
 				"val" : 20
 			},
-			"dragon" : 
-			{
+			"dragon" : {
 				"type" : "DRAGON_NATURE"
 			},
-			"KING1":
-			{
+			"KING1" : {
 				"type" : "KING",
-	            "val" : 0
+				"val" : 0
 			},
-			"fireBreath" :
-			{
+			"fireBreath" : {
 				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"spellImmunity" :
-			{
+			"spellImmunity" : {
 				"type" : "LEVEL_SPELL_IMMUNITY",
 				"val" : 5
 			},
-			"hateGiants" :
-			{
+			"hateGiants" : {
 				"type" : "HATE",
 				"subtype" : "creature.giant",
 				"val" : 50
 			},
-			"hateTitans" :
-			{
+			"hateTitans" : {
 				"type" : "HATE",
 				"subtype" : "creature.titan",
 				"val" : 50
 			}
 		},
-		"stackExperience" :
- 
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.attack"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-			},	
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.defence"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 2, 2, 2, 2, 3 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "HATE",
 					"subtype" : "creature.giant"
 				},
-				"values" : [ 70, 90, 110, 130, 150, 170, 190, 210, 230, 250 ]
+				"values" : [
+					70,
+					90,
+					110,
+					130,
+					150,
+					170,
+					190,
+					210,
+					230,
+					250
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "HATE",
 					"subtype" : "creature.titan"
 				},
-				"values" : [ 70, 90, 110, 130, 150, 170, 190, 210, 230, 250 ]
+				"values" : [
+					70,
+					90,
+					110,
+					130,
+					150,
+					170,
+					190,
+					210,
+					230,
+					250
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "FEARFUL",
 					"val" : 10,
 					"propagator" : "BATTLE_WIDE",
 					"propagationUpdater" : "BONUS_OWNER_UPDATER",
-					"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]},
-				"values" : [ false, false, false, false, false, false, false, true, true, true ]
+					"limiters" : [
+						"OPPOSITE_SIDE",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LIVING"
+						}
+					]
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "FEARFUL",
 					"valueType" : "AT_MOST",
-					"val" : 0},
-				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+					"val" : 0
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "RECEPTIVE"
 				},
-				"values" : [ false, false, false, false, false, false, false, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
 			}
 		]
 	}

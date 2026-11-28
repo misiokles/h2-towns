@@ -1,24 +1,32 @@
 {
-	"h2demarcus" :
-	{
+	"h2demarcus" : {
 		"class" : "h2deMagic",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "Dervish/heroes/9Marcus/s-spec137.bmp",
 			"specialtyLarge" : "Dervish/heroes/9Marcus/spec137.bmp",
 			"large" : "Dervish/heroes/9Marcus/HPL000EL.bmp",
 			"small" : "Dervish/heroes/9Marcus/HPS000EL.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "h2delv1", "min" : 9, "max" : 15 },
-			{ "creature" : "h2delv2", "min" :  6, "max" :  9 },
-			{ "creature" : "h2delv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "h2delv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "h2delv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "h2delv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "intelligence"
@@ -26,14 +34,12 @@
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "马库斯",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在智力技能上每级得到5%的额外奖励。",
 				"tooltip" : "智力",
 				"name" : "智力"
@@ -52,6 +58,3 @@
 		}
 	}
 }
-
-
-

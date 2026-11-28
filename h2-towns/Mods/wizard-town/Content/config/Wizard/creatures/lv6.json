@@ -1,43 +1,40 @@
 {
-	"h2wilv6":
-	{
-		"name" :
-		{
+	"h2wilv6" : {
+		"name" : {
 			"plural" : "祆教僧侣",
 			"singular" : "祆教僧侣"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 12,
-			 "min" : 5
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 5
 		},
 		"faction" : "h2wizard",
-		"upgrades": ["h2wilv6up"],
+		"upgrades" : [
+			"h2wilv6up"
+		],
 		"aiValue" : 1761,
 		"attack" : 15,
 		"shots" : 12,
 		"doubleWide" : false,
-                "cost" :
-		{
+		"cost" : {
 			"gold" : 1000
 		},
-		"damage" :
-		{
-			 "max" : 25,
-			 "min" : 15
+		"damage" : {
+			"max" : 25,
+			"min" : 15
 		},
 		"defense" : 15,
 		"fightValue" : 1633,
-		"graphics" :
-		{
-			
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
-			"missile" :
-			{
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
+			"missile" : {
 				"projectile" : "CPRZEAX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -45,107 +42,171 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			},
 			"animation" : "Wizard/creatures/battle/c038mage.def",
 			"map" : "Wizard/creatures/map/lv6map.def",
 			"iconSmall" : "Wizard/creatures/iconsSmall/CPrS038T.bmp",
 			"iconLarge" : "Wizard/creatures/iconsBig/cprs038.bmp",
 			"timeBetweenFidgets" : 1
-               },
+		},
 		"growth" : 2,
 		"hitPoints" : 100,
 		"level" : 6,
-		
-		"sound" :
-		{
+
+		"sound" : {
 			"attack" : "UXatack.wav",
 			"defend" : "UXdefend.wav",
 			"killed" : "UXkill.wav",
-			"move"   : "UXmove.wav",
-			"wince"  : "UXwince.wav"
+			"move" : "UXmove.wav",
+			"wince" : "UXwince.wav"
 		},
 		"speed" : 7,
-		"abilities":
-		{
-			"canShoot" :
-			{
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-            "manaChannel" :	
-			{
+			"manaChannel" : {
 				"type" : "MANA_CHANNELING",
-				"val" : 5	
+				"val" : 5
 			},
-			"spellPoints" : 
-			{
+			"spellPoints" : {
 				"type" : "CASTS",
 				"val" : 5
 			},
-		    "casterPrayer" :
-			{
+			"casterPrayer" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.lightningBolt",
 				"val" : 0
 			},
-            "spellPower" :
-			{
+			"spellPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",
 				"subtype" : "spell.lightningBolt",
 				"val" : 25
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 4, 5, 6, 7, 8, 9 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 7, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
-					"type" : "LEVEL_SPELL_IMMUNITY",				
+				"bonus" : {
+					"type" : "LEVEL_SPELL_IMMUNITY"
 				},
-				"values" : [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 1 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			}
-		]	
+		]
 	}
 }
-

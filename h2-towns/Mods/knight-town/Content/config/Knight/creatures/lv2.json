@@ -1,25 +1,23 @@
 {
-	"h2cslv2":
-	{
-		"name" :
-		{
+	"h2cslv2" : {
+		"name" : {
 			"plural" : "弓箭手",
 			"singular" : "弓箭手"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 30,
-			 "min" : 16
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 16
 		},
 		"faction" : "csknight",
-		"upgrades": ["h2cslv2up"],
+		"upgrades" : [
+			"h2cslv2up"
+		],
 		"level" : 2,
 		"attack" : 6,
 		"defense" : 3,
-		"damage" :
-		{
-			 "min" : 2,
-			 "max" : 3
+		"damage" : {
+			"min" : 2,
+			"max" : 3
 		},
 		"growth" : 9,
 		"hitPoints" : 10,
@@ -27,29 +25,24 @@
 		"shots" : 24,
 		"fightValue" : 223,
 		"aiValue" : 220,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 100
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "Knight/creatures/battle/lv2.def",
 			"map" : "Knight/creatures/map/lv2map.def",
 			"iconSmall" : "Knight/creatures/iconsSmall/CPrS002C.bmp",
 			"iconLarge" : "Knight/creatures/iconsBig/cprs002.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
-				"projectile": "PLCBOWX",
+			"missile" : {
+				"projectile" : "PLCBOWX",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -57,97 +50,161 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
-			}
-		},	
-		"sound" :
-		{
-			"attack": "LCRSATTK.wav",
-			"defend": "LCRSDFND.wav",
-			"killed": "LCRSKILL.wav",
-			"move": "LCRSMOVE.wav",
-			"shoot": "LCRSSHOT.wav",
-			"wince": "LCRSWNCE.wav"
-         },
-		"abilities" :
-		{
-			
-		   "canShoot" :
-			{
-				"type" : "SHOOTER"
-			
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
 		},
-		"stackExperience" :
-		[
+		"sound" : {
+			"attack" : "LCRSATTK.wav",
+			"defend" : "LCRSDFND.wav",
+			"killed" : "LCRSKILL.wav",
+			"move" : "LCRSMOVE.wav",
+			"shoot" : "LCRSSHOT.wav",
+			"wince" : "LCRSWNCE.wav"
+		},
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
+			}
+		},
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 2, 3, 3, 3, 4 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 1, 1, 2, 2, 3, 3, 3, 4, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 1, 2, 2, 2, 3, 3, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 1, 1, 1, 2, 2, 3, 3, 3 ]
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "NO_WALL_PENALTY"
 				},
-				"values" : [ false, false, true, true, true, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "ENEMY_DEFENCE_REDUCTION"
 				},
-				"values" : [ 4, 8, 12, 16, 20, 24, 28, 32, 36, 40 ]
+				"values" : [
+					4,
+					8,
+					12,
+					16,
+					20,
+					24,
+					28,
+					32,
+					36,
+					40
+				]
 			}
 		]
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-

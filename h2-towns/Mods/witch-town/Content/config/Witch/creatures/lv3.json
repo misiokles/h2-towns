@@ -1,27 +1,25 @@
 {
-	"h2frlv3":
-	{
-		"name" :
-		{
+	"h2frlv3" : {
+		"name" : {
 			"plural" : "蜥蜴人",
 			"singular" : "蜥蜴人"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 25,
-			 "min" : 12
+		"advMapAmount" : {
+			"max" : 25,
+			"min" : 12
 		},
 		"faction" : "h2witch",
-		"upgrades": ["h2frlv3up"],
-		"hasDoubleWeek": true,
+		"upgrades" : [
+			"h2frlv3up"
+		],
+		"hasDoubleWeek" : true,
 		"level" : 3,
 		"horde" : 4,
 		"attack" : 8,
 		"defense" : 6,
-		"damage" :
-		{
-			 "min" : 3,
-			 "max" : 6
+		"damage" : {
+			"min" : 3,
+			"max" : 6
 		},
 		"growth" : 7,
 		"hitPoints" : 25,
@@ -30,29 +28,24 @@
 		"fightValue" : 533,
 		"aiValue" : 483,
 		"doubleWide" : false,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 200
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "Witch/creatures/battle/c102liza.def",
 			"map" : "Witch/creatures/map/lv3map.def",
 			"iconSmall" : "Witch/creatures/iconsSmall/CPrS102F.bmp",
 			"iconLarge" : "Witch/creatures/iconsBig/cprs102.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
-				"projectile": "PLCBOWX",
+			"missile" : {
+				"projectile" : "PLCBOWX",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -60,100 +53,189 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
 		},
-		"abilities":
-		{
-			"canShoot" :
-			{
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
-			
 			},
-		    "petrify" :
-			{
+			"petrify" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.poison",
 				"val" : 10
-			},
+			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "spell.stoneGaze"
-					
 				},
-				"values" : [ 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 ]				
+				"values" : [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "spell.paralyze", //paralyze,
 					"addInfo" : 74
 				},
-				"values" : [ 5, 5, 5, 5, 10, 10, 10, 15, 15, 20 ]				
+				"values" : [
+					5,
+					5,
+					5,
+					5,
+					10,
+					10,
+					10,
+					15,
+					15,
+					20
+				]
 			},
 			{
-				"bonus" :
-				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "deathStare", "addInfo": {"situation": "melee"}},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]				
+				"bonus" : {
+					"type" : "COMBAT_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"addInfo" : {
+						"situation" : "melee"
+					}
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 0, 1, 1, 1, 1, 1, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			}
 		],
-		"sound" :
-		{
-			"attack": "GRIFATTK.wav",
-			"defend": "GRIFDFND.wav",
-			"killed": "GRIFKILL.wav",
-			"move": "GRIFMOVE.wav",
-			"wince": "GRIFWNCE.wav"
+		"sound" : {
+			"attack" : "GRIFATTK.wav",
+			"defend" : "GRIFDFND.wav",
+			"killed" : "GRIFKILL.wav",
+			"move" : "GRIFMOVE.wav",
+			"wince" : "GRIFWNCE.wav"
 		}
 	}
 }
-
-
-

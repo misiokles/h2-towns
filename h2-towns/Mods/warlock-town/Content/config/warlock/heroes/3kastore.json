@@ -1,29 +1,23 @@
 {
-	"h2wakastore" :
-	{
+	"h2wakastore" : {
 		"class" : "h2warlock",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "卡斯托",
 			"biography" : "卡斯托在恩洛斯参加了两次战争，大概还呆在那里。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在防御术上每级得到5%的额外奖励。",
-				"tooltip" :  "技能加成：防御术",
+				"tooltip" : "技能加成：防御术",
 				"name" : "防御术"
 			}
 		},
 
-
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/3kastore/spec-small.bmp",
 			"specialtyLarge" : "warlock/heroes/3kastore/spec-large.bmp",
 			"large" : "warlock/heroes/3kastore/kastore.bmp",
 			"small" : "warlock/heroes/3kastore/kastorel.bmp"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -51,9 +45,8 @@
 				"skill" : "tactics"
 			}
 		],
-		
-		"specialty": 
-		{
+
+		"specialty" : {
 			"bonuses" : {
 				"armorer" : {
 					"type" : "GENERAL_DAMAGE_REDUCTION",

@@ -1,28 +1,23 @@
 {
-	"h2wabarok" :
-	{
+	"h2wabarok" : {
 		"class" : "h2warlock",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "巴洛克",
 			"biography" : "巴洛克是一个悲情的术士，经历了一段神秘的过去。他为阿拉马勋爵服务而失败，然后继续在阿基巴德·铁拳的领导下继续这一壮举。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在抵抗术上每级得到5%的额外奖励。",
 				"tooltip" : "抵抗术",
 				"name" : "抵抗术"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/13barok/s-spec93.bmp",
 			"specialtyLarge" : "warlock/heroes/13barok/spec93.bmp",
 			"large" : "warlock/heroes/13barok/barok.bmp",
 			"small" : "warlock/heroes/13barok/barokl.bmp"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -40,8 +35,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "resistance"
@@ -51,7 +45,7 @@
 				"skill" : "luck"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"resistance" : {

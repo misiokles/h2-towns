@@ -26,8 +26,12 @@
 			},
 			"description" : "{初级中古召魂术}\n\n初级中古召魂术可以将阵亡生物的10%转换为骷髅。",
 			"effects" : {
-				"main" : { "val" : 10 },
-				"power" : { "val" : 1 }
+				"main" : {
+					"val" : 10
+				},
+				"power" : {
+					"val" : 1
+				}
 			}
 		},
 		"advanced" : {
@@ -38,8 +42,12 @@
 			},
 			"description" : "{中级中古召魂术}\n\n中级中古召魂术可以将阵亡生物的20%转换为骷髅。",
 			"effects" : {
-				"main" : { "val" : 20 },
-				"power" : { "val" : 2 }
+				"main" : {
+					"val" : 20
+				},
+				"power" : {
+					"val" : 2
+				}
 			}
 		},
 		"expert" : {
@@ -50,8 +58,12 @@
 			},
 			"description" : "{高级中古召魂术}\n\n高级中古召魂术可以将阵亡生物的30%转换为骷髅。",
 			"effects" : {
-				"main" : { "val" : 30 },
-				"power" : { "val" : 3 }
+				"main" : {
+					"val" : 30
+				},
+				"power" : {
+					"val" : 3
+				}
 			}
 		}
 	}

@@ -1,25 +1,33 @@
 {
-	"h2wivilfrey" :
-	{
+	"h2wivilfrey" : {
 		"class" : "h2wiMight",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "Wizard/heroes/6Vilfrey/s-spec38.bmp",
 			"specialtyLarge" : "Wizard/heroes/6Vilfrey/spec38.bmp",
 			"large" : "Wizard/heroes/6Vilfrey/HPL037AL.bmp",
 			"small" : "Wizard/heroes/6Vilfrey/HPS037AL.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "h2wilv1", "min" : 9, "max" : 15 },
-			{ "creature" : "h2wilv2", "min" :  6, "max" :  9 },
-			{ "creature" : "h2wilv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "h2wilv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "h2wilv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "h2wilv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "armorer"
@@ -27,18 +35,15 @@
 			{
 				"level" : "basic",
 				"skill" : "leadership"
-			},
+			}
 		],
-		"spellbook" :
-		[
+		"spellbook" : [
 			"slayer"
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "维尔弗里",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "使用杀戮成性魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
 				"tooltip" : "杀戮成性。",
 				"name" : "杀戮成性"

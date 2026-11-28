@@ -1,118 +1,184 @@
 {
-	"h2delv6":
-	{
-		"name" :
-		{
+	"h2delv6" : {
+		"name" : {
 			"plural" : "死神",
 			"singular" : "死神"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 12,
-			 "min" : 5
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 5
 		},
 		"faction" : "h2deMagic",
-		"upgrades": ["h2delv6up"],
+		"upgrades" : [
+			"h2delv6up"
+		],
 		"aiValue" : 1761,
 		"attack" : 15,
 		"doubleWide" : false,
-                "cost" :
-		{
+		"cost" : {
 			"gold" : 1000
 		},
-		"damage" :
-		{
-			 "max" : 25,
-			 "min" : 15
+		"damage" : {
+			"max" : 25,
+			"min" : 15
 		},
 		"defense" : 15,
 		"fightValue" : 1633,
-		"graphics" :
-		{
-			
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"animation" : "Dervish/creatures/battle/c128anub.def",
 			"map" : "Dervish/creatures/map/lv6map.def",
 			"iconSmall" : "Dervish/creatures/iconsSmall/CPrS128E.bmp",
 			"iconLarge" : "Dervish/creatures/iconsBig/cprs128.bmp",
 			"timeBetweenFidgets" : 1
-               },
+		},
 		"growth" : 2,
 		"hitPoints" : 100,
 		"level" : 6,
-		
-		"sound" :
-		{
+
+		"sound" : {
 			"attack" : "UXatack.wav",
 			"defend" : "UXdefend.wav",
 			"killed" : "UXkill.wav",
-			"move"   : "UXmove.wav",
-			"wince"  : "UXwince.wav"
+			"move" : "UXmove.wav",
+			"wince" : "UXwince.wav"
 		},
 		"speed" : 8,
-		"abilities":
-		{
-			"soulsteal" :
-			{"type": "COMBAT_EVENT_TRIGGER", "val": 10, "subtype": "soulSteal", "addInfo": {"permanent": true}},
-			"regeneration" : 
-			{ 
-			   "type" : "HP_REGENERATION", 
-			   "val" : 30 
+		"abilities" : {
+			"soulsteal" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"val" : 10,
+				"subtype" : "soulSteal",
+				"addInfo" : {
+					"permanent" : true
+				}
 			},
-            "summonGuardians" :
-			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "summonGuardians", "val": 50, "addInfo": {"creature": "creature.h2delv4"}}
+			"regeneration" : {
+				"type" : "HP_REGENERATION",
+				"val" : 30
+			},
+			"summonGuardians" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "summonGuardians",
+				"val" : 50,
+				"addInfo" : {
+					"creature" : "creature.h2delv4"
+				}
+			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 4, 5, 6, 7, 8, 9 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 7, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
-					"type" : "LEVEL_SPELL_IMMUNITY",				
+				"bonus" : {
+					"type" : "LEVEL_SPELL_IMMUNITY"
 				},
-				"values" : [ 0, 0, 0, 0, 0, 0, 0, 1, 1, 1 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 1 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			}
-		]	
+		]
 	}
 }
-

@@ -1,25 +1,21 @@
 {
-	"h2decommander":
-	{
-		"name" :
-		{
+	"h2decommander" : {
+		"name" : {
 			"plural" : "牛头人",
 			"singular" : "牛头人"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 25,
 			"min" : 16
 		},
 		"faction" : "h2deMagic",
-                "level" : 0,
+		"level" : 0,
 		"special" : true,
 		"attack" : 5,
 		"defense" : 5,
-		"damage" :
-		{
-			 "min" : 10,
-			 "max" : 10
+		"damage" : {
+			"min" : 10,
+			"max" : 10
 		},
 		"growth" : 9,
 		"doubleWide" : false,
@@ -28,29 +24,24 @@
 		"shots" : 24,
 		"fightValue" : 1000,
 		"aiValue" : 1000,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 140
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "Dervish/creatures/battle/commander.def",
 			"map" : "Dervish/creatures/map/commap.def",
 			"iconSmall" : "Dervish/creatures/iconsSmall/coms.bmp",
 			"iconLarge" : "Dervish/creatures/iconsBig/comb.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "CPRZEAX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -58,57 +49,59 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"hasDoubleWeek": false,
-		"sound" :
-		{
-			"attack": "AMAGATTK.wav",
-			"defend": "AMAGDFND.wav",
-			"killed": "AMAGKILL.wav",
-			"move": "AMAGMOVE.wav",
-			"shoot": "AMAGSHOT.wav",
-			"wince": "AMAGWNCE.wav"
-                },
-		"abilities" :
-		{
-			
-		   "canShoot" :
-			{
+		},
+		"hasDoubleWeek" : false,
+		"sound" : {
+			"attack" : "AMAGATTK.wav",
+			"defend" : "AMAGDFND.wav",
+			"killed" : "AMAGKILL.wav",
+			"move" : "AMAGMOVE.wav",
+			"shoot" : "AMAGSHOT.wav",
+			"wince" : "AMAGWNCE.wav"
+		},
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"magicResistance" :
-			{
+			"magicResistance" : {
 				"type" : "MAGIC_RESISTANCE",
 				"val" : 5
 			},
-			"castsAmount" :
-			{
+			"castsAmount" : {
 				"type" : "CASTS",
 				"val" : 1
 			},
-			"enchant" :
-			{
+			"enchant" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 1
 			},
-			"spellpower" :
-			{
+			"spellpower" : {
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 100
 			},
-			"castSpeed" :
-			{
+			"castSpeed" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.mirth",
 				"val" : 3
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
 			}
-		}	
+		}
 	}
 }
-

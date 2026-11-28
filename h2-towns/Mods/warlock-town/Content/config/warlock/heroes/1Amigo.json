@@ -1,33 +1,27 @@
 {
-	"h2wacrodo" :
-	{
+	"h2wacrodo" : {
 		"class" : "h2waamigo",
 
-        "texts" :
-		{
+		"texts" : {
 			"name" : "阿密古",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "使用护体石肤魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
 				"tooltip" : "Spell Bonus: Stone skin",
 				"name" : "护体石肤"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/1Amigo/s-spec81.png",
 			"specialtyLarge" : "warlock/heroes/1Amigo/spec81.png",
 			"large" : "warlock/heroes/1Amigo/HPL080OV.png",
 			"small" : "warlock/heroes/1Amigo/HPS080OV.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"stoneSkin"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,7 +49,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"stoneSkin" : {
@@ -64,7 +57,7 @@
 					"type" : "SPECIAL_SPELL_LEV",
 					"updater" : "TIMES_HERO_LEVEL",
 					"val" : 3
-				}			
+				}
 			}
 		}
 	}

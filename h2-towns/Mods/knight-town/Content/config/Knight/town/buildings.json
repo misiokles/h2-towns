@@ -1,28 +1,20 @@
 {
-	"csknight" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"csknight" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "1级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "2级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 4,
 						"mercury" : 4,
 						"ore" : 4,
@@ -31,15 +23,13 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "3级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 6,
@@ -48,15 +38,13 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" :
-				{
+				"mageGuild4" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "4级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 8,
@@ -65,15 +53,13 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild3"
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "5级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 10,
 						"ore" : 5,
@@ -82,197 +68,181 @@
 						"gems" : 10,
 						"gold" : 1000
 					},
-					
-					"upgrades" : "mageGuild4"	
-                },	
-				"tavern" :
-				{
+
+					"upgrades" : "mageGuild4"
+				},
+				"tavern" : {
 					"name" : "酒馆",
 					"description" : "酒馆可提高驻军的士气。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"shipyard" :
-				{
+				"shipyard" : {
 					"name" : "船坞",
 					"description" : "船坞允许你购买船只。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"gold" : 2000
-					},
-					
-				},		
-				"fort" :
-				{
+					}
+				},
+				"fort" : {
 					"name" : "堡垒",
 					"description" : "堡垒可为你的城镇提供城墙。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
-					},
-					
+					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "大本营",
 					"description" : "大本营不仅使生物的基本生长率提高50%，还能加强城镇的防御设施。",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
-					
+
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "城堡",
 					"description" : "城堡可提供2座副箭塔以加强城镇的防御，而且还使生物的基本生长率加倍。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000,
 						"wood" : 10,
 						"ore" : 10
 					},
-					
+
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "议事堂",
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
-					
+
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "内政厅",
 					"description" : "内政厅可以让你购买城镇建筑，并每天向你提供1000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					
-					"requires" : [ "tavern"],
+
+					"requires" : [
+						"tavern"
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "议会",
 					"description" : "议会可以让你购买城镇建筑并每天向你提供2000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					],
+
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "国会",
 					"description" : "国会每天向你提供4000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					
-					"requires" : ["castle"] ,
+
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "市场",
 					"description" : "市场可让你交换资源(你所拥有的市场越多，价格越便宜)。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"name" : "物资仓库",
 					"description" : "物资仓库每天为你额外提供1木材和1矿石。",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"produce": { "ore": 1, "wood": 1 },
-					"requires" : ["marketplace"],
-					
+					"produce" : {
+						"ore" : 1,
+						"wood" : 1
+					},
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "铁匠铺可向你的军队提供弩车。",
 					"name" : "铁匠铺",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
 					},
-					"warMachine" : "ballista",
-					
+					"warMachine" : "ballista"
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "水井使枪兵和高级枪兵的周产量+4。",
 					"name" : "水井",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					
-					"upgrades" : "dwellingLvl3"	
+
+					"upgrades" : "dwellingLvl3"
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"description" : "水井使枪兵和高级枪兵的周产量+4。",
 					"name" : "水井",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					"requires" : ["horde1"],
-					
+					"requires" : [
+						"horde1"
+					],
+
 					"upgrades" : "dwellingUpLvl3",
 					"mode" : "auto"
 				},
-				"ship" :
-				{
+				"ship" : {
 					"name" : "船只",
-					"description" : "船员们正在等待起航。",
-					
+					"description" : "船员们正在等待起航。"
 				},
-				"special1" : 
-				{
+				"special1" : {
 					"description" : "在攻城战中，英雄像能使部队士气+2。",
 					"name" : "英雄像",
-					"cost" : 
-					{
-                        "wood" : 20,
+					"cost" : {
+						"wood" : 20,
 						"gold" : 2000
 					},
 					"type" : "escapeTunnel",
-					"requires" : ["mageGuild1"],
-					
+					"requires" : [
+						"mageGuild1"
+					]
 				},
-				"special2" :
-				{
+				"special2" : {
 					"description" : "马厩能提高来访英雄的陆上移动能力。",
 					"name" : "马厩",
-					"cost" :
-					{
-						"wood"    : 10,
+					"cost" : {
+						"wood" : 10,
 						"gold" : 2000
 					},
 					"configuration" : {
@@ -281,79 +251,101 @@
 							{
 								"message" : "@core.genrltxt.580",
 								"movePoints" : 400,
-								"bonuses" : [ { "type" : "MOVEMENT", "subtype" : "heroMovementLand",  "val" : 400, "valueType" : "ADDITIVE_VALUE", "duration" : "ONE_WEEK"} ]
+								"bonuses" : [
+									{
+										"type" : "MOVEMENT",
+										"subtype" : "heroMovementLand",
+										"val" : 400,
+										"valueType" : "ADDITIVE_VALUE",
+										"duration" : "ONE_WEEK"
+									}
+								]
 							}
 						]
 					},
-					"requires" : ["dwellingLvl4"],
-					
-				},				
-				"grail" :
-				{
-                    "description" : "天使像使每周的生物产量提高50%，每天为你的王国额外提供5000个金币，并使所有己方英雄的士气+2。",	
+					"requires" : [
+						"dwellingLvl4"
+					]
+				},
+				"grail" : {
+					"description" : "天使像使每周的生物产量提高50%，每天为你的王国额外提供5000个金币，并使所有己方英雄的士气+2。",
 					"name" : "天使像",
-					
-					"produce": { "gold": 5000 },
-					"bonuses" : [ { "type" : "MORALE", "val" : 2, "propagator" : "PLAYER" } ],
+
+					"produce" : {
+						"gold" : 5000
+					},
+					"bonuses" : [
+						{
+							"type" : "MORALE",
+							"val" : 2,
+							"propagator" : "PLAYER"
+						}
+					],
 					"mode" : "grail"
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "草屋允许你招募农民。",
 					"name" : "草屋",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 500,
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" : [ "fort" ],
-					
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "箭术靶场允许你招募弓箭手。",
 					"name" : "箭术靶场",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" : [ "dwellingLvl1" ],
-					
+					"requires" : [
+						"dwellingLvl1"
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "警卫室允许你招募枪兵。",
 					"name" : "警卫室",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-					"requires" :["allOf", ["dwellingLvl4"], ["fort"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "训练场允许你招募弩手。",
 					"name" : "训练场",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"ore" : 5
 					},
-					"requires" : [ "allOf", [ "blacksmith" ], [ "dwellingLvl1" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "兵工厂允许你招募剑士。",
 					"name" : "兵工厂",
-					
-					"cost" : 
-					{
+
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 5,
 						"ore" : 2,
@@ -362,94 +354,99 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "dwellingLvl4" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "马术竞技场允许你招募骑兵。",
 					"name" : "马术竞技场",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 5000,
 						"wood" : 20
 					},
-					"requires" : [ "special2" ],
-					
+					"requires" : [
+						"special2"
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "大教堂允许你招募武士。",
 					"name" : "大教堂",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 5,
 						"gems" : 5,
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", [ "dwellingLvl5" ], [ "dwellingLvl6"], ["mageGuild2"]],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"dwellingLvl6"
+						],
+						[
+							"mageGuild2"
+						]
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "升级草屋允许你招募民兵。",
 					"name" : "升级草屋",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-					
-					"requires" :   ["fort"],
+
+					"requires" : [
+						"fort"
+					],
 					"upgrades" : "dwellingLvl1"
 				},
-				
-				"dwellingUpLvl2" :
-				{
+
+				"dwellingUpLvl2" : {
 					"description" : "升级箭术靶场允许你招募高级箭手。",
 					"name" : "升级箭术靶场",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1000,
 						"wood" : 5,
 						"ore" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl2"
-				},				
-				"dwellingUpLvl3" :
-				{
+				},
+				"dwellingUpLvl3" : {
 					"description" : "升级警卫室允许你招募高级枪兵。",
 					"name" : "升级警卫室",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-							
+
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "升级训练场允许你招募高级弩手。",
 					"name" : "升级训练场",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"ore" : 5,
 						"crystal" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
-					
+				"dwellingUpLvl5" : {
 					"description" : "升级兵工厂允许你招募高级剑客。",
 					"name" : "升级兵工厂",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 2,
 						"gold" : 1000,
 						"ore" : 2,
@@ -458,33 +455,29 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					
+
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "升级马术竞技场允许你招募高级骑兵。",
 					"name" : "升级马术竞技场",
-					"cost" : 
-					{	
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 10
 					},
-					
+
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "升级大教堂允许你招募高级武士。",
 					"name" : "升级大教堂",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 5,
 						"gems" : 5,
 						"ore" : 5,
 						"gold" : 5000
 					},
-					
+
 					"upgrades" : "dwellingLvl7"
 				}
 			}

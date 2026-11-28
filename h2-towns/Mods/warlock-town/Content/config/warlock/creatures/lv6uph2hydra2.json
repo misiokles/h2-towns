@@ -1,127 +1,203 @@
 {
-	"h2hydra2":
-	{
-		"advMapAmount" :
-		{
+	"h2hydra2" : {
+		"advMapAmount" : {
 			"max" : 20,
 			"min" : 8
 		},
 		"faction" : "warlock",
 		"aiValue" : 1132,
 		"attack" : 17,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 1000
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 40,
 			"min" : 20
 		},
 		"defense" : 13,
 		"fightValue" : 890,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "warlock/battle/lv4up.def",
-			"animationTime" : { "attack" : 1,  "idle" : 10, "walk" : 1 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"map" : "warlock/map/lv4upmap.def",
 			"iconSmall" : "warlock/iconsSmall/lv4up.bmp",
 			"iconLarge" : "warlock/iconsBig/lv4up.bmp",
-			"timeBetweenFidgets" : 1,
-			},
+			"timeBetweenFidgets" : 1
+		},
 		"growth" : 3,
 		"hitPoints" : 85,
-	    "doubleWide" : true,
+		"doubleWide" : true,
 		"level" : 6,
-		"name" : { "plural" : "高级九头蛇", "singular" : "高级九头蛇" },
-		"sound" :
-		{
-			"attack": "HYDRATTK.wav",
-			"defend": "HYDRDFND.wav",
-			"killed": "HYDRKILL.wav",
-			"move": "HYDRMOVE.wav",
-			"wince": "HYDRWNCE.wav"
+		"name" : {
+			"plural" : "高级九头蛇",
+			"singular" : "高级九头蛇"
+		},
+		"sound" : {
+			"attack" : "HYDRATTK.wav",
+			"defend" : "HYDRDFND.wav",
+			"killed" : "HYDRKILL.wav",
+			"move" : "HYDRMOVE.wav",
+			"wince" : "HYDRWNCE.wav"
 		},
 		"speed" : 9,
-		"abilities":
-		{
-			"noRetaliate" :
-			{
+		"abilities" : {
+			"noRetaliate" : {
 				"type" : "BLOCKS_RETALIATION"
 			},
-			"revenger" :
-			{
+			"revenger" : {
 				"type" : "REVENGE"
 			},
-			"attackAll" :
-			{
+			"attackAll" : {
 				"type" : "ATTACKS_ALL_ADJACENT"
 			}
 		},
-		"stackExperience" :
- 
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.attack"
 				},
-				"values" : [ 1, 2, 3, 4, 4, 5, 6, 7, 8, 9 ]
-			},	
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.defence"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 7, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 0, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "ADDITIONAL_RETALIATION"
 				},
-				"values" : [ 0, 0, 0, 0, 1, 1, 2, 2, 3, 4 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "FEARFUL",
 					"valueType" : "AT_MOST",
-					"val" : 0},
-				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+					"val" : 0
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			}
 		]
 	}

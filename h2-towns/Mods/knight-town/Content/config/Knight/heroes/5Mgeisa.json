@@ -1,24 +1,32 @@
 {
-	"h2mgeisa" :
-	{
+	"h2mgeisa" : {
 		"class" : "h2csMight",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "Knight/heroes/5Mgeisa/s-spec5.bmp",
 			"specialtyLarge" : "Knight/heroes/5Mgeisa/spec5.bmp",
 			"large" : "Knight/heroes/5Mgeisa/HPL004KN.bmp",
 			"small" : "Knight/heroes/5Mgeisa/HPS004KN.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "h2cslv1", "min" : 9, "max" : 15 },
-			{ "creature" : "h2cslv2", "min" :  6, "max" :  9 },
-			{ "creature" : "h2cslv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "h2cslv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "h2cslv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "h2cslv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[       
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -28,19 +36,16 @@
 				"skill" : "armorer"
 			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "姆盖撒",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在防御术上每级得到5%的额外奖励。",
-                "tooltip" : "防御术",
-                "name" : "防御术"
+				"tooltip" : "防御术",
+				"name" : "防御术"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"meteorShower"
 		],
 		"specialty" : {
@@ -55,5 +60,5 @@
 				}
 			}
 		}
-  }
+	}
 }

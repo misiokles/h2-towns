@@ -1,33 +1,27 @@
 {
-	"h2wagargoyle" :
-	{
+	"h2wagargoyle" : {
 		"class" : "h2warlock",
 
-        "texts" :
-		{
+		"texts" : {
 			"name" : "盖里克",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在后勤学上每级得到5%的额外奖励。",
 				"tooltip" : "后勤学",
 				"name" : "后勤学"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/15Gargoyle/s-spec95.bmp",
 			"specialtyLarge" : "warlock/heroes/15Gargoyle/spec95.bmp",
 			"large" : "warlock/heroes/15Gargoyle/HPL094WL.bmp",
 			"small" : "warlock/heroes/15Gargoyle/HPS094WL.bmp"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,7 +49,7 @@
 				"skill" : "logistics"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"logistics" : {

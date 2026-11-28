@@ -1,28 +1,22 @@
 {
-	"h2wavesper" :
-	{
+	"h2wavesper" : {
 		"class" : "h2warlock",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "维斯佩",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "使用连珠火球魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
 				"tooltip" : "连珠火球",
 				"name" : "连珠火球"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "warlock/heroes/11vesper/s-spec91.bmp",
 			"specialtyLarge" : "warlock/heroes/11vesper/spec91.bmp",
 			"large" : "warlock/heroes/11vesper/vesper.bmp",
 			"small" : "warlock/heroes/11vesper/vesperl.bmp"
 		},
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -40,8 +34,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -51,8 +44,7 @@
 				"skill" : "scouting"
 			}
 		],
-		"spellbook" :
-		[
+		"spellbook" : [
 			"fireball"
 		],
 		"specialty" : {
@@ -64,6 +56,6 @@
 					"val" : 3
 				}
 			}
-		}	
+		}
 	}
 }

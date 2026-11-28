@@ -1,25 +1,33 @@
 {
-	"h3detimur" :
-	{
+	"h3detimur" : {
 		"class" : "h2deMagic",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "Dervish/heroes/14Timur/s-spec142.bmp",
 			"specialtyLarge" : "Dervish/heroes/14Timur/spec142.bmp",
 			"large" : "Dervish/heroes/14Timur/HPL005EL.bmp",
 			"small" : "Dervish/heroes/14Timur/HPS005EL.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "h2delv1", "min" : 9, "max" : 15 },
-			{ "creature" : "h2delv2", "min" :  6, "max" :  9 },
-			{ "creature" : "h2delv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "h2delv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "h2delv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "h2delv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -27,14 +35,12 @@
 			{
 				"level" : "basic",
 				"skill" : "offence"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "帖木儿",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在进攻术上每级得到5%的额外奖励。",
 				"tooltip" : "进攻术",
 				"name" : "进攻术"
@@ -51,6 +57,6 @@
 					"targetSourceType" : "SECONDARY_SKILL"
 				}
 			}
-		}		
+		}
 	}
 }

@@ -1,32 +1,26 @@
 {
-	"h2wawrathmont" :
-	{
+	"h2wawrathmont" : {
 		"class" : "h2warlock",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "拉托蒙",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到3级以后提高狮鹫与高级狮鹫的攻击力与防御力。",
 				"tooltip" : "狮鹫",
 				"name" : "狮鹫"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/7wrathmont/s-spec87.bmp",
 			"specialtyLarge" : "warlock/heroes/7wrathmont/spec87.bmp",
 			"large" : "warlock/heroes/7wrathmont/wrathmont.bmp",
 			"small" : "warlock/heroes/7wrathmont/wrathmontl.bmp"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"weakness"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -43,8 +37,7 @@
 				"min" : 3
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -54,7 +47,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "h2griffin"
 		}

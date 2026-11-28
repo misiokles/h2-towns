@@ -1,28 +1,20 @@
 {
-	"h2necromancer" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"h2necromancer" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "1级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "2级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 4,
 						"mercury" : 4,
 						"ore" : 4,
@@ -31,15 +23,13 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "3级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 6,
@@ -48,15 +38,13 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" :
-				{
+				"mageGuild4" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "4级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 8,
@@ -65,15 +53,13 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild3"
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "5级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 10,
 						"ore" : 5,
@@ -82,154 +68,143 @@
 						"gems" : 10,
 						"gold" : 1000
 					},
-					
-					"upgrades" : "mageGuild4"	
-                },	
-				"tavern" :
-				{
+
+					"upgrades" : "mageGuild4"
+				},
+				"tavern" : {
 					"name" : "酒馆",
 					"description" : "酒馆可提高驻军的士气。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"shipyard" :
-				{
+				"shipyard" : {
 					"name" : "船坞",
 					"description" : "船坞允许你购买船只。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"gold" : 2000
-					},
-					
-				},		
-				"fort" :
-				{
+					}
+				},
+				"fort" : {
 					"name" : "堡垒",
 					"description" : "堡垒可为你的城镇提供城墙。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
-					},
-					
+					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "大本营",
 					"description" : "大本营不仅使生物的基本生长率提高50%，还能加强城镇的防御设施。",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
-					
+
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "城堡",
 					"description" : "城堡可提供2座副箭塔以加强城镇的防御，而且还使生物的基本生长率加倍。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000,
 						"wood" : 10,
 						"ore" : 10
 					},
-					
+
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "议事堂",
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
-					
+
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "内政厅",
 					"description" : "内政厅可以让你购买城镇建筑，并每天向你提供1000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					
-					"requires" : [ "tavern"],
+
+					"requires" : [
+						"tavern"
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "议会",
 					"description" : "议会可以让你购买城镇建筑并每天向你提供2000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					],
+
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "国会",
 					"description" : "国会每天向你提供4000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					
-					"requires" : ["castle"] ,
+
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "市场",
 					"description" : "市场可让你交换资源(你所拥有的市场越多，价格越便宜)。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"name" : "物资仓库",
 					"description" : "物资仓库每天为你额外提供1木材和1矿石。",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"produce": { "ore": 1, "wood": 1 },
-					"requires" : ["marketplace"],
-					
+					"produce" : {
+						"ore" : 1,
+						"wood" : 1
+					},
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "铁匠铺可向你的军队提供弩车。",
 					"name" : "铁匠铺",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
 					},
-					"warMachine" : "ballista",
-					
+					"warMachine" : "ballista"
 				},
-				"special2" : 
-				{
+				"special2" : {
 					"description" : "风暴使每个来访英雄的力量+1。",
 					"name" : "风暴",
-					"cost" : 
-					{
-                        "wood" : 20,
+					"cost" : {
+						"wood" : 20,
 						"gold" : 2000
 					},
 					"configuration" : {
@@ -237,63 +212,67 @@
 						"rewards" : [
 							{
 								"message" : "@core.genrltxt.582",
-								"primary" : { "spellpower" : 1 }
+								"primary" : {
+									"spellpower" : 1
+								}
 							}
 						]
 					},
-					"requires" : ["mageGuild1"],
-					
+					"requires" : [
+						"mageGuild1"
+					]
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "墓穴使骷髅和高级骷髅的周产量+20。",
 					"name" : "墓穴",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					
-					"upgrades" : "dwellingLvl1"	
+
+					"upgrades" : "dwellingLvl1"
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"description" : "墓穴使骷髅和高级骷髅的周产量+20。",
 					"name" : "墓穴",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					"requires" : ["horde1"],
-					
+					"requires" : [
+						"horde1"
+					],
+
 					"upgrades" : "dwellingUpLvl1",
 					"mode" : "auto"
 				},
-				"ship" :
-				{
+				"ship" : {
 					"name" : "船只",
-					"description" : "船员们正在等待起航。",
-					
+					"description" : "船员们正在等待起航。"
 				},
-				"special1" : 
-				{
+				"special1" : {
 					"description" : "神龛每天额外为王国提供1个矿石和500金币。",
 					"name" : "神龛",
-					"cost" : 
-					{
-                        "wood" : 20,
+					"cost" : {
+						"wood" : 20,
 						"gold" : 2000
 					},
-					"produce": { "gold":500, "gems":1, "crystal":1, "sulfur":1, "mercury":1, "wood":1,	"ore": 1 },
-					"requires" : ["mageGuild1"],
-					
+					"produce" : {
+						"gold" : 500,
+						"gems" : 1,
+						"crystal" : 1,
+						"sulfur" : 1,
+						"mercury" : 1,
+						"wood" : 1,
+						"ore" : 1
+					},
+					"requires" : [
+						"mageGuild1"
+					]
 				},
-				"special3" :
-				{
+				"special3" : {
 					"description" : "骷髅堆可以给来访的英雄增加1000点经验值。",
 					"name" : "骷髅堆",
-					"cost" :
-					{
-						"wood"    : 10,
+					"cost" : {
+						"wood" : 10,
 						"gold" : 2000
 					},
 					"configuration" : {
@@ -305,85 +284,98 @@
 							}
 						]
 					},
-					"requires" : ["dwellingLvl4"],
-					
-				},				
-				"grail" :
-				{
-                    "description" : "亡灵之门使每周的生物产量提高50%，每天为你的王国额外提供5000个金币及10单位的宝石。并且使所有战争机器的生命值提升200点。",	
+					"requires" : [
+						"dwellingLvl4"
+					]
+				},
+				"grail" : {
+					"description" : "亡灵之门使每周的生物产量提高50%，每天为你的王国额外提供5000个金币及10单位的宝石。并且使所有战争机器的生命值提升200点。",
 					"name" : "亡灵之门",
-					
-					"produce": { "gold" : 5000, "gems": 10 },
+
+					"produce" : {
+						"gold" : 5000,
+						"gems" : 10
+					},
 					"bonuses" : [
-					{
-						"type" : "STACK_HEALTH",
-						"val" : 200,
-						"propagator" : "PLAYER",
-						"limiters" : [
 						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"parameters" : [ "SIEGE_WEAPON" ]
-						}]
-					}],
+							"type" : "STACK_HEALTH",
+							"val" : 200,
+							"propagator" : "PLAYER",
+							"limiters" : [
+								{
+									"type" : "HAS_ANOTHER_BONUS_LIMITER",
+									"parameters" : [
+										"SIEGE_WEAPON"
+									]
+								}
+							]
+						}
+					],
 					"mode" : "grail"
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"description" : "坑道允许你招募骷髅。",
 					"name" : "坑道",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 500,
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" : [ "fort" ],
-					
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "墓地允许你招募僵尸。",
 					"name" : "墓地",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" : [ "dwellingLvl1" ],
-					
+					"requires" : [
+						"dwellingLvl1"
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "金字塔允许你招募木乃伊。",
 					"name" : "金字塔",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-					"requires" :["allOf", ["dwellingLvl4"], ["fort"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"fort"
+						]
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "大厦允许你招募吸血鬼。",
 					"name" : "大厦",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"ore" : 5
 					},
-					"requires" : [ "allOf", [ "blacksmith" ], [ "dwellingLvl1" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "黑暗塔允许你招募死亡骑士。",
 					"name" : "黑暗塔",
-					
-					"cost" : 
-					{
+
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 5,
 						"ore" : 2,
@@ -392,94 +384,99 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					"requires" : [ "allOf", [ "mageGuild1" ], [ "dwellingLvl4" ] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "陵墓允许你招募地鬼。",
 					"name" : "陵墓",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 5000,
 						"wood" : 20
 					},
-					"requires" : [ "special2" ],
-					
+					"requires" : [
+						"special2"
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "实验室允许你招募骨龙。",
 					"name" : "实验室",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 5,
 						"gems" : 5,
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", [ "dwellingLvl5" ], [ "dwellingLvl6"], ["mageGuild2"]],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"dwellingLvl6"
+						],
+						[
+							"mageGuild2"
+						]
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "升级坑道允许你招募高级骷髅。",
 					"name" : "升级坑道",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-					
-					"requires" :   ["fort"],
+
+					"requires" : [
+						"fort"
+					],
 					"upgrades" : "dwellingLvl1"
 				},
-				
-				"dwellingUpLvl2" :
-				{
+
+				"dwellingUpLvl2" : {
 					"description" : "升级墓地允许你招募高级僵尸。",
 					"name" : "升级墓地",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1000,
 						"wood" : 5,
 						"ore" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl2"
-				},				
-				"dwellingUpLvl3" :
-				{
+				},
+				"dwellingUpLvl3" : {
 					"description" : "升级金字塔允许你招募高级木乃伊。",
 					"name" : "升级金字塔",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5
 					},
-							
+
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "升级大厦允许你招募高级吸血鬼。",
 					"name" : "升级大厦",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
 						"ore" : 5,
 						"crystal" : 5
 					},
-					
+
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
-					
+				"dwellingUpLvl5" : {
 					"description" : "升级黑暗塔允许你招募高级死亡骑士。",
 					"name" : "升级黑暗塔",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 2,
 						"gold" : 1000,
 						"ore" : 2,
@@ -488,33 +485,29 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					
+
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "升级陵墓允许你招募高级地鬼。",
 					"name" : "升级陵墓",
-					"cost" : 
-					{	
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 10
 					},
-					
+
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "升级实验室允许你招募高级骨龙。",
 					"name" : "升级实验室",
-					"cost" : 
-					{
+					"cost" : {
 						"wood" : 5,
 						"gems" : 5,
 						"ore" : 5,
 						"gold" : 5000
 					},
-					
+
 					"upgrades" : "dwellingLvl7"
 				}
 			}

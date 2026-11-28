@@ -1,24 +1,32 @@
 {
-	"h2wisegovian" :
-	{
+	"h2wisegovian" : {
 		"class" : "h2wiMagic",
 		"female" : false,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "Wizard/heroes/11Segovian/s-spec43.bmp",
 			"specialtyLarge" : "Wizard/heroes/11Segovian/spec43.bmp",
 			"large" : "Wizard/heroes/11Segovian/HPL042WZ.bmp",
 			"small" : "Wizard/heroes/11Segovian/HPS042WZ.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "h2wilv1", "min" : 9, "max" : 15 },
-			{ "creature" : "h2wilv2", "min" :  6, "max" :  9 },
-			{ "creature" : "h2wilv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "h2wilv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "h2wilv2",
+				"min" : 6,
+				"max" : 9
+			},
+			{
+				"creature" : "h2wilv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
-		"skills" :
-		[       
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -28,19 +36,16 @@
 				"skill" : "estates"
 			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "赛格文",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在理财术技能上每级得到5%的额外奖励。",
 				"tooltip" : "理财术",
 				"name" : "理财术"
 			}
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"meteorShower"
 		],
 		"specialty" : {
@@ -54,6 +59,6 @@
 					"targetSourceType" : "SECONDARY_SKILL"
 				}
 			}
-		}		
+		}
 	}
 }

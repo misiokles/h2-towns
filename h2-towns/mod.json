@@ -4,14 +4,12 @@
 	"version" : "1.0.1",
 	"author" : "menzhiyuan",
 	"contact" : "https://vk.com/",
-	"modType": "Expansion",
-	"language": "chinese",
-	"compatibility" :
-	{
+	"modType" : "Expansion",
+	"language" : "chinese",
+	"compatibility" : {
 		"min" : "1.5.0"
 	},
-	"changelog" :
-    {
+	"changelog" : {
 		"1.0.1" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
 			"Migrated Enchanted, Rebirth, Death Stare, Destruction, Soul Steal, Life Drain, Summon Guardians to COMBAT_EVENT_TRIGGER definitions.",
@@ -20,8 +18,10 @@
 			"Updated hero-level scaling to named GROWS_WITH_LEVEL parameters.",
 			"Fixed an invalid leading-zero town-screen coordinate in Dervish Town."
 		],
-		"1.0.0"   : [ "Initial release" ]
-    },
+		"1.0.0" : [
+			"Initial release"
+		]
+	},
 	"chinese" : {
 		"name" : "英雄无敌2城镇",
 		"description" : "将英雄无敌2城镇迁移到VCMI中。"

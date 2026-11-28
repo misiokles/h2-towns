@@ -1,111 +1,172 @@
 {
-	"h2delv6up":
-	{
-		"name" :
-		{
+	"h2delv6up" : {
+		"name" : {
 			"plural" : "高级死神",
 			"singular" : "高级死神"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 10,
-			 "min" : 5
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 5
 		},
 		"faction" : "h2deMagic",
 		"aiValue" : 2261,
 		"attack" : 16,
 		"doubleWide" : false,
-                "cost" :
-		{
+		"cost" : {
 			"gold" : 1200
 		},
-		"damage" :
-		{
-			 "max" : 25,
-			 "min" : 20
+		"damage" : {
+			"max" : 25,
+			"min" : 20
 		},
 		"defense" : 16,
 		"fightValue" : 2133,
-		"graphics" :
-		{
-			
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 1 },
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
+			},
 			"animation" : "Dervish/creatures/battle/c129anubup.def",
 			"map" : "Dervish/creatures/map/lv6upmap",
 			"iconSmall" : "Dervish/creatures/iconsSmall/CPrS129E.bmp",
 			"iconLarge" : "Dervish/creatures/iconsBig/cprs129.bmp",
 			"timeBetweenFidgets" : 1
-               },
+		},
 		"growth" : 2,
 		"hitPoints" : 100,
 		"level" : 6,
-		
-		"sound" :
-		{
+
+		"sound" : {
 			"attack" : "UXatack.wav",
 			"defend" : "UXdefend.wav",
 			"killed" : "UXkill.wav",
-			"move"   : "UXmove.wav",
-			"wince"  : "UXwince.wav"
+			"move" : "UXmove.wav",
+			"wince" : "UXwince.wav"
 		},
 		"speed" : 9,
-		"abilities":
-		{
-			"soulsteal" :
-			{"type": "COMBAT_EVENT_TRIGGER", "val": 10, "subtype": "soulSteal", "addInfo": {"permanent": true}},
-			"regeneration" : 
-			{ 
-			   "type" : "HP_REGENERATION", 
-			   "val" : 30 
+		"abilities" : {
+			"soulsteal" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"val" : 10,
+				"subtype" : "soulSteal",
+				"addInfo" : {
+					"permanent" : true
+				}
 			},
-            "summonGuardians" :
-			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "summonGuardians", "val": 50, "addInfo": {"creature": "creature.h2delv4"}},
-			"deathStare" : 
-			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "deathStare", "val": 10, "addInfo": {"situation": "melee"}}
+			"regeneration" : {
+				"type" : "HP_REGENERATION",
+				"val" : 30
+			},
+			"summonGuardians" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "summonGuardians",
+				"val" : 50,
+				"addInfo" : {
+					"creature" : "creature.h2delv4"
+				}
+			},
+			"deathStare" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "deathStare",
+				"val" : 10,
+				"addInfo" : {
+					"situation" : "melee"
+				}
+			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 4, 5, 6, 7, 8, 9 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 7, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
-					"type" : "LEVEL_SPELL_IMMUNITY",				
+				"bonus" : {
+					"type" : "LEVEL_SPELL_IMMUNITY"
 				},
-				"values" : [ 0, 0, 0, 0, 0, 1, 1, 1, 1, 1 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			}
-		]	
+		]
 	}
 }

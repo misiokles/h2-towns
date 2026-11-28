@@ -1,33 +1,27 @@
 {
-	"h2wacrodo" :
-	{
+	"h2wacrodo" : {
 		"class" : "h2warlock",
 
-        "texts" :
-		{
+		"texts" : {
 			"name" : "摩押",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到2级以后提高石像鬼与高级石像鬼的攻击力与防御力。",
 				"tooltip" : "石像鬼",
 				"name" : "石像鬼"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/12Moab/s-spec92.bmp",
 			"specialtyLarge" : "warlock/heroes/12Moab/spec92.bmp",
 			"large" : "warlock/heroes/12Moab/HPL091WL.bmp",
 			"small" : "warlock/heroes/12Moab/HPS091WL.bmp"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,7 +49,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "h2gargoyle"
 		}

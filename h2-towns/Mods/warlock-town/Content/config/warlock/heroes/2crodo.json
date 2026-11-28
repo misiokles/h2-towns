@@ -1,33 +1,27 @@
 {
-	"h2wacrodo" :
-	{
+	"h2wacrodo" : {
 		"class" : "h2warlock",
 
-        "texts" :
-		{
+		"texts" : {
 			"name" : "克洛多",
 			"biography" : "在为阿拉马服务期间，他选择住在红色漩涡。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在智力技能上每级得到5%的额外奖励。",
 				"tooltip" : "智力",
 				"name" : "智力"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/2crodo/s-spec82.bmp",
 			"specialtyLarge" : "warlock/heroes/2crodo/spec82.bmp",
 			"large" : "warlock/heroes/2crodo/crodo.bmp",
 			"small" : "warlock/heroes/2crodo/crodol.bmp"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,7 +49,7 @@
 				"skill" : "intelligence"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"intelligence" : {

@@ -1,34 +1,27 @@
 {
-	"h2wamartine" :
-	{
+	"h2wamartine" : {
 		"class" : "h2warlockfem",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "马丹",
 			"biography" : "马丹是一些麻烦海盗的领导人，这些海盗掠夺了阿尔伯隆勋爵王国的海岸多年，直到骑士佳拉凡在一次探险旅行中发现她的藏身处并将其消灭。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "施放火系攻击魔法造成的伤害每级提高5%。",
 				"tooltip" : "强效火系魔法",
 				"name" : "强效火系魔法"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "warlock/heroes/18martine/spec-small.bmp",
 			"specialtyLarge" : "warlock/heroes/18martine/spec-large.bmp",
 			"large" : "warlock/heroes/18martine/martine.bmp",
 			"small" : "warlock/heroes/18martine/martinel.bmp"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"disguise"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -46,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -57,7 +49,7 @@
 				"skill" : "fireMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"fireMagic" : {
@@ -71,4 +63,3 @@
 		}
 	}
 }
-

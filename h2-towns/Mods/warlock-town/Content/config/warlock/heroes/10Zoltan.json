@@ -1,33 +1,27 @@
 {
-	"h2wazoltan" :
-	{
+	"h2wazoltan" : {
 		"class" : "h2warlock",
 
-        "texts" :
-		{
+		"texts" : {
 			"name" : "佐尔坦",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到5级以后提高牛头怪与高级牛头怪的攻击力与防御力。",
 				"tooltip" : "牛头怪",
 				"name" : "牛头怪"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "warlock/heroes/10Zoltan/s-spec90.bmp",
 			"specialtyLarge" : "warlock/heroes/10Zoltan/spec90.bmp",
 			"large" : "warlock/heroes/10Zoltan/HPL089WL.bmp",
 			"small" : "warlock/heroes/10Zoltan/HPS089WL.bmp"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "h2centaur",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,7 +49,7 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "h2mino"
 		}

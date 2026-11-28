@@ -1,25 +1,33 @@
 {
-	"h2sogem" :
-	{
+	"h2sogem" : {
 		"class" : "h2soMight",
 		"female" : true,
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "Sorceress/heroes/6Gem/s-spec22.bmp",
 			"specialtyLarge" : "Sorceress/heroes/6Gem/spec22.bmp",
 			"large" : "Sorceress/heroes/6Gem/HPL021RN.bmp",
 			"small" : "Sorceress/heroes/6Gem/HPS021RN.bmp"
 		},
 
-		"army" :
-		[
-			{ "creature" : "h2solv1", "min" : 9, "max" : 15 },
-			{ "creature" : "firstAidTent", "min" :  1, "max" :  1 },
-			{ "creature" : "h2solv3", "min" :  3, "max" :  6 }
+		"army" : [
+			{
+				"creature" : "h2solv1",
+				"min" : 9,
+				"max" : 15
+			},
+			{
+				"creature" : "firstAidTent",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "h2solv3",
+				"min" : 3,
+				"max" : 6
+			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "firstAid"
@@ -27,14 +35,12 @@
 			{
 				"level" : "basic",
 				"skill" : "leadership"
-			},
+			}
 		],
-		"texts" :
-		{
+		"texts" : {
 			"name" : "格姆",
 			"biography" : "人们对这位英雄知之甚少。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在急救术上每级得到5%的额外奖励。",
 				"tooltip" : "急救术",
 				"name" : "急救术"

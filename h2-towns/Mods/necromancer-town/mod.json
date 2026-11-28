@@ -1,25 +1,23 @@
 {
 	"name" : "h2necromancer",
 	"description" : "Necromancer town",
-	"author": "menzhiyuan",
+	"author" : "menzhiyuan",
 	"version" : "0.1",
-	"contact": "https://vk.com/",
+	"contact" : "https://vk.com/",
 	"modType" : "Town",
-	"language": "chinese",
+	"language" : "chinese",
 	"chinese" : {
 		"name" : "亡灵巫师",
 		"description" : "新城镇亡灵巫师。"
 	},
-	"factions" :
-	[
+	"factions" : [
 		"config/Necromancer/town/buildings.json",
 		"config/Necromancer/town/faction.json",
 		"config/Necromancer/town/puzzle.json",
 		"config/Necromancer/town/siege.json",
 		"config/Necromancer/town/structures.json"
 	],
-    "creatures" :
-    [
+	"creatures" : [
 		"config/Necromancer/creatures/lv1.json",
 		"config/Necromancer/creatures/lv1up.json",
 		"config/Necromancer/creatures/lv2.json",
@@ -35,14 +33,12 @@
 		"config/Necromancer/creatures/lv7.json",
 		"config/Necromancer/creatures/lv7up.json",
 		"config/Necromancer/creatures/commander.json"
-    ],
-	"heroClasses" :
-	[
+	],
+	"heroClasses" : [
 		"config/Necromancer/classes/h2neMagic.json",
 		"config/Necromancer/classes/h2neMight.json"
-	 ],
-    "heroes" :
-    [
+	],
+	"heroes" : [
 		"config/Necromancer/heroes/1Sam.json",
 		"config/Necromancer/heroes/2Cuom.json",
 		"config/Necromancer/heroes/3Xialvti.json",
@@ -59,11 +55,10 @@
 		"config/Necromancer/heroes/14Gaius.json",
 		"config/Necromancer/heroes/15Lord Palmer.json",
 		"config/Necromancer/heroes/16Mephista.json"
-    ],
-    "objects" :
-    [
+	],
+	"objects" : [
 		"config/Necromancer/dwellings.json"
-    ],
+	],
 	"skills" : [
 		"config/Necromancer/skills/ne_nnecromancy"
 	],

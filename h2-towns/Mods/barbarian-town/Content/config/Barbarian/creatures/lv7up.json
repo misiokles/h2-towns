@@ -1,16 +1,30 @@
 {
 	"h2balv7up" : {
-		"advMapAmount" : {"max" : 8, "min" : 3},
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
+		},
 		"aiValue" : 6925,
 		"attack" : 25,
-		"cost" : { "gold" : 3000, "wood" : 3, "ore" : 2 },
-		"damage" : {"max" : 45, "min" : 25},
+		"cost" : {
+			"gold" : 3000,
+			"wood" : 3,
+			"ore" : 2
+		},
+		"damage" : {
+			"max" : 45,
+			"min" : 25
+		},
 		"defense" : 25,
 		"faction" : "h2barbarian",
 		"fightValue" : 5454,
 		"graphics" : {
 			"animation" : "Barbarian/creatures/battle/c097cyclUP.def",
-			"animationTime" : { "attack" : 1, "idle" : 10, "walk" : 0.8 },
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 0.8
+			},
 			"map" : "Barbarian/creatures/map/lv7upmap.def",
 			"iconSmall" : "Barbarian/creatures/iconsSmall/CPrS097S.bmp",
 			"iconLarge" : "Barbarian/creatures/iconsBig/cprs097.bmp",
@@ -19,124 +33,238 @@
 		"growth" : 1,
 		"hitPoints" : 225,
 		"speed" : 11,
-                "doubleWide" : false,
+		"doubleWide" : false,
 		"level" : 7,
-		"name" : { "plural" : "高级独眼巨人", "singular" : "高级独眼巨人" },
-		"sound" :
-		{
+		"name" : {
+			"plural" : "高级独眼巨人",
+			"singular" : "高级独眼巨人"
+		},
+		"sound" : {
 			"attack" : "TempATTK.wav",
 			"defend" : "TempDFND.wav",
 			"killed" : "TempDEAD.wav",
 			"move" : "TempMOVE.wav",
 			"wince" : "TempWNCE.wav"
-		} ,
-		"abilities":
-		{
-			
-            "reduceDefence" :
-			{
+		},
+		"abilities" : {
+			"reduceDefence" : {
 				"type" : "ENEMY_DEFENCE_REDUCTION",
 				"val" : 50
 			},
-			"basicSlayer" : 
-			{ 
-			    "type" : "KING", 
-			    "val": 0 
+			"basicSlayer" : {
+				"type" : "KING",
+				"val" : 0
 			},
-			"threeHeads" :  
-			{	
-			   "type" : "THREE_HEADED_ATTACK"
+			"threeHeads" : {
+				"type" : "THREE_HEADED_ATTACK"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.attack"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-			},	
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "PRIMARY_SKILL",
 					"subtype" : "primarySkill.defence"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMax"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageMin"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 2, 3, 3, 3, 3, 3, 3, 4 ]
+				"values" : [
+					0,
+					0,
+					2,
+					3,
+					3,
+					3,
+					3,
+					3,
+					3,
+					4
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
 					"subtype" : "spellSchool.earth"
 				},
-				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "FEARFUL",
 					"val" : 10,
 					"propagator" : "BATTLE_WIDE",
 					"propagationUpdater" : "BONUS_OWNER_UPDATER",
-					"limiters" : ["OPPOSITE_SIDE", {"type": "HAS_ANOTHER_BONUS_LIMITER", "bonusType": "LIVING"}]},
-				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+					"limiters" : [
+						"OPPOSITE_SIDE",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "LIVING"
+						}
+					]
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "FEARFUL",
 					"valueType" : "AT_MOST",
-					"val" : 0},
-				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+					"val" : 0
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" : 
-				{
+				"bonus" : {
 					"type" : "SPELL_IMMUNITY",
 					"subtype" : "spell.blind"
 				},
-				"values" : [ false, false, false, false, false, false, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "ADDITIONAL_ATTACK"
 				},
-				"values" : [ 0, 0, 0, 0, 0, 0, 1, 1, 1, 1 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1
+				]
 			}
 		]
 	}
