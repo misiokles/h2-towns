@@ -1,7 +1,7 @@
 {
 	"name" : "H2 Towns",
 	"description" : "Migration towns from Heroes2 to VCMI",
-	"version" : "1.0.0",
+	"version" : "1.0.1",
 	"author" : "menzhiyuan",
 	"contact" : "https://vk.com/",
 	"modType": "Expansion",
@@ -12,6 +12,14 @@
 	},
 	"changelog" :
     {
+		"1.0.1" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
+			"Migrated Enchanted, Rebirth, Death Stare, Destruction, Soul Steal, Life Drain, Summon Guardians to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Fear and Fearless to FEARFUL (10% fear aura and AT_MOST 0 immunity).",
+			"Updated bonus propagators: PLAYER_PROPAGATOR -> PLAYER, VISITED_TOWN_AND_VISITOR -> TOWN_AND_VISITOR.",
+			"Updated hero-level scaling to named GROWS_WITH_LEVEL parameters.",
+			"Fixed an invalid leading-zero town-screen coordinate in Dervish Town."
+		],
 		"1.0.0"   : [ "Initial release" ]
     },
 	"chinese" : {

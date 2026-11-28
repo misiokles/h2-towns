@@ -15,7 +15,7 @@
 						"ore" : 5,
 						"gold" : 2000
 					},
-					"id" : 0
+					
 				},
 				"mageGuild2" :
 				{
@@ -31,7 +31,7 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					"id" : 1,
+					
 					"upgrades" : "mageGuild1"
 				},
 				"mageGuild3" :
@@ -48,7 +48,7 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					"id" : 2,
+					
 					"upgrades" : "mageGuild2"
 				},
 				"mageGuild4" :
@@ -65,7 +65,7 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					"id" : 3,
+					
 					"upgrades" : "mageGuild3"
 				},
 				"mageGuild5" :
@@ -82,7 +82,7 @@
 						"gems" : 10,
 						"gold" : 1000
 					},
-					"id" : 4,
+					
 					"upgrades" : "mageGuild4"	
                 },	
 				"tavern" :
@@ -94,7 +94,7 @@
 						"wood" : 5,
 						"gold" : 500
 					},
-					"id" : 5
+					
 				},
 				"shipyard" :
 				{
@@ -105,7 +105,7 @@
 						"wood" : 20,
 						"gold" : 2000
 					},
-					"id" : 6
+					
 				},		
 				"fort" :
 				{
@@ -117,7 +117,7 @@
 						"ore" : 10,
 						"gold" : 5000
 					},
-					"id" : 7
+					
 				},
 				"citadel" :
 				{
@@ -128,7 +128,7 @@
 						"ore" : 5,
 						"gold" : 2500
 					},
-					"id" : 8,
+					
 					"upgrades" : "fort"
 				},
 				"castle" :
@@ -141,14 +141,14 @@
 						"wood" : 10,
 						"ore" : 10
 					},
-					"id" : 9,
+					
 					"upgrades" : "citadel"
 				},
 				"villageHall" :
 				{
 					"name" : "议事堂",
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
-					"id" : 10,
+					
 					"mode" : "auto"
 				},
 				"townHall" :
@@ -159,7 +159,7 @@
 					{
 						"gold" : 2500
 					},
-					"id" : 11,
+					
 					"requires" : [ "tavern"],
 					"upgrades" : "villageHall"
 				},
@@ -172,7 +172,7 @@
 						"gold" : 5000
 					},
 					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
-					"id" : 12,
+					
 					"upgrades" : "townHall"
 				},
 				"capitol" :
@@ -183,7 +183,7 @@
 					{
 						"gold" : 10000
 					},
-					"id" : 13,
+					
 					"requires" : ["castle"] ,
 					"upgrades" : "cityHall"
 				},
@@ -196,7 +196,7 @@
 						"wood" : 5,
 						"gold" : 500
 					},
-					"id" : 14
+					
 				},
 				"resourceSilo" :
 				{
@@ -209,7 +209,7 @@
 					},
 					"produce": { "sulfur": 1 },
 					"requires" : ["marketplace"],
-					"id" : 15
+					
 				},
 				"blacksmith" :
 				{
@@ -221,7 +221,7 @@
 						"gold" : 1000
 					},
 					"warMachine" : "ballista",
-					"id" : 16
+					
 				},
 				"special1" : 
 				{
@@ -235,7 +235,7 @@
 					"produce": { "gold" : 1000, "gems": 1 },
 					"type" : "mysticPond",
 					"requires" : ["mageGuild1"],
-					"id" : 17
+					
 				},
 				"horde1" :
 				{
@@ -245,7 +245,7 @@
 					{
 						"gold" : 1000
 					},
-					"id" : 18
+					
 				},
 				"horde1Upgr" :
 				{
@@ -256,14 +256,14 @@
 						"gold" : 1000
 					},
 					"requires" : ["horde1"],
-					"id" : 19,
+					
 					"mode" : "auto"
 				},
 				"ship" :
 				{
 					"name" : "船只",
 					"description" : "船员们正在等待起航。",
-					"id" : 20
+					
 				},
 				"special2" : 
 				{
@@ -278,9 +278,9 @@
 						{ 
 						"type" : "LUCK", 
 						"val": 2, 
-						"propagator" : "VISITED_TOWN_AND_VISITOR" } ],
+						"propagator" : "TOWN_AND_VISITOR" } ],
 					"requires" : ["mageGuild1"],
-					"id" : 21
+					
 				},
 				"special3" :
 				{
@@ -293,7 +293,7 @@
 					},
 					"produce": { "gold": 500 },
 					"requires" : ["dwellingLvl4"],
-					"id" : 22
+					
 				},	
 				"horde2" :
 				{
@@ -303,7 +303,7 @@
 					{
 						"gold" : 1000
 					},
-					"id" : 24	
+					
 				},
 				"horde2Upgr" :
 				{
@@ -314,18 +314,18 @@
 						"gold" : 1000
 					},
 					"requires" : ["horde2"],
-					"id" : 25,
+					
 					"mode" : "auto"
 				},
 				"grail" :
 				{
                     "description" : "时空之塔使每周的生物产量提高50%，每天为你的王国额外提供5000个金币，提升英雄的魔力技能30%，并且在攻城战中使驻守英雄的力量+10。",	
 					"name" : "时空之塔",
-					"id" : 26,
+					
 					"produce": { "gold": 5000 },
 					"bonuses": [
 						{ "type": "PRIMARY_SKILL", "subtype": "primarySkill.spellpower", "val": 10 },
-						{ "type": "SPELL_DAMAGE", "val": 30, "valueType": "ADDITIVE_VALUE","propagator": "PLAYER_PROPAGATOR" } 						
+						{ "type": "SPELL_DAMAGE", "val": 30, "valueType": "ADDITIVE_VALUE","propagator": "PLAYER" } 						
 					],
 					"mode" : "grail"
 				},
@@ -340,7 +340,7 @@
 						"ore" : 5
 					},
 					"requires" : [ "fort" ],
-					"id" : 30
+					
 				},
 				"dwellingLvl2" :
 				{
@@ -353,7 +353,7 @@
 						"ore" : 5
 					},
 					"requires" : [ "dwellingLvl1" ],
-					"id" : 31
+					
 				},
 				"dwellingLvl3" :
 				{
@@ -365,7 +365,7 @@
 						"ore" : 5
 					},
 					"requires" :["allOf", ["dwellingLvl4"], ["fort"] ],
-					"id" : 32
+					
 				},
 				"dwellingLvl4" :
 				{
@@ -377,7 +377,7 @@
 						"ore" : 5
 					},
 					"requires" : [ "allOf", [ "blacksmith" ], [ "dwellingLvl1" ] ],
-					"id" : 33
+					
 				},
 				"dwellingLvl5" :
 				{
@@ -395,7 +395,7 @@
 						"crystal" : 2
 					},
 					"requires" : [ "allOf", [ "mageGuild1" ], [ "dwellingLvl4" ] ],
-					"id" : 34
+					
 				},
 				"dwellingLvl6" :
 				{
@@ -407,7 +407,7 @@
 						"wood" : 20
 					},
 					"requires" : [ "special2" ],
-					"id" : 35
+					
 				},
 				"dwellingLvl7" :
 				{
@@ -421,7 +421,7 @@
 						"gold" : 5000
 					},
 					"requires" : [ "allOf", [ "dwellingLvl5" ], [ "dwellingLvl6"], ["mageGuild2"]],
-					"id" : 36
+					
 				},
 				"dwellingUpLvl1" :
 				{
@@ -432,7 +432,7 @@
 						"gold" : 1000,
 						"ore" : 5
 					},
-					"id" : 37,
+					
 					"requires" :   ["fort"],
 					"upgrades" : "dwellingLvl1"
 				},
@@ -447,7 +447,7 @@
 						"wood" : 5,
 						"ore" : 5
 					},
-					"id" : 38,
+					
 					"upgrades" : "dwellingLvl2"
 				},				
 				"dwellingUpLvl3" :
@@ -459,7 +459,7 @@
 						"gold" : 1000,
 						"ore" : 5
 					},
-					"id" : 39,		
+							
 					"upgrades" : "dwellingLvl3"
 				},
 				"dwellingUpLvl4" :
@@ -472,7 +472,7 @@
 						"ore" : 5,
 						"crystal" : 5
 					},
-					"id" : 40,
+					
 					"upgrades" : "dwellingLvl4"
 				},
 				"dwellingUpLvl5" :
@@ -490,7 +490,7 @@
 						"mercury" : 2,
 						"crystal" : 2
 					},
-					"id" : 41,
+					
 					"upgrades" : "dwellingLvl5"
 				},
 				"dwellingUpLvl6" :
@@ -502,7 +502,7 @@
 						"gold" : 3000,
 						"wood" : 10
 					},
-					"id" : 42,
+					
 					"upgrades" : "dwellingLvl6"
 				},
 				"dwellingUpLvl7" :
@@ -516,7 +516,7 @@
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"id" : 43,
+					
 					"upgrades" : "dwellingLvl7"
 				}
 			}

@@ -108,11 +108,7 @@
 			},
 			{
 				"bonus" :
-				{
-					"type" : "ENCHANTED",
-					"subtype" : "spell.stoneSkin",
-					"addInfo" : 3
-				},
+				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "addInfo": {"spell": "spell.stoneSkin", "massive": false}},
 				"values" : [ 0, 0, 1, 1, 2, 2, 2, 2, 3, 3 ]	
 			},
 			{

@@ -76,12 +76,8 @@
 				"type" : "SHOOTER"
 			},
 			"deathStare" : 
-			{
-				"type" : "DEATH_STARE",
-				"subtype" : "deathStareGorgon",
-				"val" : 10
-			},
-			"drainsLife" :{"type" : "LIFE_DRAIN","val" : 50},
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "deathStare", "val": 10, "addInfo": {"situation": "melee"}},
+			"drainsLife" :{"type": "COMBAT_EVENT_TRIGGER", "val": 50, "subtype": "lifeDrain", "addInfo": {}},
 			"castDisease" : {"addInfo" : 1000,"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.nec05","val" : 25},
             "drainsMana" :{"type" : "MANA_DRAIN",	"val" : 2	}

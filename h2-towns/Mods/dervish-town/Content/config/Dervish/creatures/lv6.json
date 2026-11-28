@@ -53,21 +53,14 @@
 		"abilities":
 		{
 			"soulsteal" :
-			{
-				"type" : "SOUL_STEAL",
-				"val" : 10,
-			},
+			{"type": "COMBAT_EVENT_TRIGGER", "val": 10, "subtype": "soulSteal", "addInfo": {"permanent": true}},
 			"regeneration" : 
 			{ 
 			   "type" : "HP_REGENERATION", 
 			   "val" : 30 
 			},
             "summonGuardians" :
-			{
-				"type" : "SUMMON_GUARDIANS",
-				"subtype" : "creature.h2delv4",
-				"val" : 50
-			}
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "summonGuardians", "val": 50, "addInfo": {"creature": "creature.h2delv4"}}
 		},
 		"stackExperience" :
 		[

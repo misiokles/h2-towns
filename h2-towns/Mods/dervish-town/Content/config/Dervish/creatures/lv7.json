@@ -82,12 +82,7 @@
 				"val" : 20
 			},
 			"decimation" :
-			{
-				"type" : "DESTRUCTION",
-                "subtype" : "destructionKillPercentage",
-                "val" : 25,
-				"addInfo" : 20
-			},
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "destruction", "val": 25, "addInfo": {"killBy": "percentage", "amount": 20}},
 		    "immunity" :
             {
                "subtype" : "spellSchool.air",
@@ -132,18 +127,15 @@
 			},
 			{
 				"bonus" :
-				{
-					"type" : "ENCHANTED",
-					"subtype" : "spell.prayer",
-					"addInfo" : 3
-				},
+				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "addInfo": {"spell": "spell.prayer", "massive": false}},
 				"values" : [ 0, 0, 0, 1, 1, 2, 2, 3, 3, 3 ]	
 			},
 			{
 				"bonus" :
 				{
-					"type" : "FEARLESS"
-				},
+					"type" : "FEARFUL",
+					"valueType" : "AT_MOST",
+					"val" : 0},
 				"values" : [ false, false, false, false, true, true, true, true, true, true ]
 			},
 			{

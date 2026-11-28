@@ -77,11 +77,7 @@
 				"type" : "SHOOTER"
 			},
 			"deathStare" : 
-			{
-				"type" : "DEATH_STARE",
-				"subtype" : "deathStareGorgon",
-				"val" : 10
-			},
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "deathStare", "val": 10, "addInfo": {"situation": "melee"}},
             "deathCloud" :{"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "spell.deathCloud"},
 		    "drainsMana" :{"type" : "MANA_DRAIN",	"val" : 2	}

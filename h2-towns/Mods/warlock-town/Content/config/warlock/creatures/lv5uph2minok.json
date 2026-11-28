@@ -50,12 +50,13 @@
 			{
 				"type" : "MORALE",
 	            "val" : 1,
-	            "valueType" : "INDEPENDENT_MAX"
+	            "valueType" : "AT_LEAST"
 			},
 			"fearless" : 
 			{
-				"type" : "FEARLESS"
-			},
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0},
 			"extraRetaliation" :
 			{
 				"type" : "ADDITIONAL_RETALIATION",
@@ -125,11 +126,7 @@
 			},
 			{
 				"bonus" :
-				{
-					"type" : "ENCHANTED",
-					"subtype" : "spell.mirth",
-					"addInfo" : 3
-				},
+				{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "addInfo": {"spell": "spell.mirth", "massive": false}},
 				"values" : [ 0, 0, 0, 0, 2, 2, 2, 2, 2, 2 ]	
 			}
 		]	
