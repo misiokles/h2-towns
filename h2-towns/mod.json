@@ -1,15 +1,16 @@
 {
 	"name" : "H2 Towns",
 	"description" : "Migration towns from Heroes2 to VCMI",
-	"version" : "1.0.1",
+	"version" : "1.0.2",
 	"author" : "menzhiyuan",
 	"contact" : "https://vk.com/",
 	"modType" : "Expansion",
 	"language" : "chinese",
 	"compatibility" : {
-		"min" : "1.5.0"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"1.0.2" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Updated legacy creature upgrade rules.", "Updated legacy spell specialties.", "Migrated spell specialty scaling.", "Updated native terrain configuration."],
 		"1.0.1" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
 			"Migrated Enchanted, Rebirth, Death Stare, Destruction, Soul Steal, Life Drain, Summon Guardians to COMBAT_EVENT_TRIGGER definitions.",

@@ -52,8 +52,7 @@
 			"bonuses" : {
 				"berserk" : {
 					"subtype" : "spell.berserk",
-					"type" : "SPECIAL_SPELL_LEV",
-					"updater" : "TIMES_HERO_LEVEL",
+					"type" : "SPECIAL_SPELL_SCALING",
 					"val" : 5
 				}
 			}

@@ -47,7 +47,7 @@
 		"speed" : 9,
 		"abilities" : {
 			"soulsteal" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"val" : 10,
 				"subtype" : "soulSteal",
 				"addInfo" : {
@@ -59,7 +59,7 @@
 				"val" : 30
 			},
 			"summonGuardians" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "summonGuardians",
 				"val" : 50,
 				"addInfo" : {
@@ -67,7 +67,7 @@
 				}
 			},
 			"deathStare" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "deathStare",
 				"val" : 10,
 				"addInfo" : {

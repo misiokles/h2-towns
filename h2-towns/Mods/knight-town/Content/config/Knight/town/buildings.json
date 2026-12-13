@@ -233,7 +233,7 @@
 						"wood" : 20,
 						"gold" : 2000
 					},
-					"type" : "escapeTunnel",
+					"bonuses" : [ { "type" : "MORALE", "val" : 2 } ],
 					"requires" : [
 						"mageGuild1"
 					]

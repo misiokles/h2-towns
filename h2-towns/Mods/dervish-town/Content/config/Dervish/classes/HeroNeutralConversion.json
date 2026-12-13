@@ -4,42 +4,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -50,42 +50,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -96,42 +96,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -142,42 +142,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -188,42 +188,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -234,42 +234,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -280,42 +280,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -326,42 +326,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -372,42 +372,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -418,42 +418,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -464,42 +464,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -510,42 +510,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -556,42 +556,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -602,42 +602,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -648,42 +648,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -694,42 +694,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -740,42 +740,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}
@@ -786,42 +786,42 @@
 			"bonuses" : {
 				"conversionPikeman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.pikeman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.pikeman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1"
 				},
 				"conversionHalberdier" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.halberdier",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.halberdier", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv1up"
 				},
 				"conversionArcher" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.archer",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.archer", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2"
 				},
 				"conversionMarksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.marksman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.marksman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv2up"
 				},
 				"conversionSwordsman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.swordsman",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.swordsman", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4"
 				},
 				"conversionCrusader" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.crusader",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.crusader", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv4up"
 				},
 				"conversionMonk" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.monk",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.monk", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5"
 				},
 				"conversionZealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.zealot",
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.zealot", "includeUpgrades" : false } ],
 					"addInfo" : "creature.felv5up"
 				}
 			}

@@ -247,7 +247,7 @@
 						"wood" : 20,
 						"gold" : 2000
 					},
-					"height" : "high",
+					"bonuses" : [ { "type" : "SIGHT_RADIUS", "val" : 2 } ],
 					"requires" : [
 						"mageGuild1"
 					]

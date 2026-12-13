@@ -239,6 +239,7 @@
 					]
 				},
 				"statue" : {
+					"id" : 21,
 					"description" : "雕像每天为你额外提供250个金币。",
 					"produce" : {
 						"gold" : 250
@@ -377,7 +378,8 @@
 					"name" : "高级洞穴",
 					"cost" : {
 						"gold" : 1000
-					}
+					},
+					"upgrades" : "dwellingLvl1"
 				},
 				"dwellingUpLvl2" : {
 					"description" : "高级地穴允许你招募高级石像鬼。",
@@ -388,7 +390,8 @@
 					},
 					"requires" : [
 						"dwellingLvl1"
-					]
+					],
+					"upgrades" : "dwellingLvl2"
 				},
 				"dwellingUpLvl3" : {
 					"description" : "高级巢穴允许你招募高级狮鹫。",
@@ -404,7 +407,8 @@
 						[
 							"dwellingUpLvl1"
 						]
-					]
+					],
+					"upgrades" : "dwellingLvl3"
 				},
 				"dwellingUpLvl4" : {
 					"description" : "高级土牢允许你招募高级邪眼。",
@@ -446,7 +450,7 @@
 						"dwellingLvl4"
 					],
 
-					"upgrades" : "dwellingLvl4"
+					"upgrades" : "dwellingLvl6"
 				},
 				"dwellingUpLvl7" : {
 					"description" : "红塔允许你招募红龙。",

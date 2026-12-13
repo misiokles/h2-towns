@@ -89,7 +89,7 @@
 				"val" : 20
 			},
 			"decimation" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "destruction",
 				"val" : 25,
 				"addInfo" : {
@@ -179,7 +179,7 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "spell.prayer",

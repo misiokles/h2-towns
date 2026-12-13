@@ -1,6 +1,7 @@
 {
 	"ne_nnecromancy" : {
 		"name" : "中古召魂术",
+		"specialty" : [],
 		"gainChance" : {
 			"might" : 0,
 			"magic" : 0
@@ -22,6 +23,7 @@
 			"images" : {
 				"small" : "Necromancer/skills/smallBasic",
 				"medium" : "Necromancer/skills/mediumBasic",
+				"scenarioBonus" : "Necromancer/skills/mediumBasic",
 				"large" : "Necromancer/skills/largeBasic"
 			},
 			"description" : "{初级中古召魂术}\n\n初级中古召魂术可以将阵亡生物的10%转换为骷髅。",
@@ -38,6 +40,7 @@
 			"images" : {
 				"small" : "Necromancer/skills/smallAdvanced",
 				"medium" : "Necromancer/skills/mediumAdvanced",
+				"scenarioBonus" : "Necromancer/skills/mediumAdvanced",
 				"large" : "Necromancer/skills/largeAdvanced"
 			},
 			"description" : "{中级中古召魂术}\n\n中级中古召魂术可以将阵亡生物的20%转换为骷髅。",
@@ -54,6 +57,7 @@
 			"images" : {
 				"small" : "Necromancer/skills/smallExpert",
 				"medium" : "Necromancer/skills/mediumExpert",
+				"scenarioBonus" : "Necromancer/skills/mediumExpert",
 				"large" : "Necromancer/skills/largeExpert"
 			},
 			"description" : "{高级中古召魂术}\n\n高级中古召魂术可以将阵亡生物的30%转换为骷髅。",

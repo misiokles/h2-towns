@@ -207,7 +207,7 @@
 						"wood" : 20,
 						"gold" : 2000
 					},
-					"type" : "escapeTunnel",
+					"bonuses" : [ { "type" : "BATTLE_CAN_FLEE", "val" : 10 } ],
 					"requires" : [
 						"mageGuild1"
 					]

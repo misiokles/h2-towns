@@ -80,7 +80,7 @@
 				"type" : "SHOOTER"
 			},
 			"deathStare" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "deathStare",
 				"val" : 10,
 				"addInfo" : {
@@ -88,7 +88,7 @@
 				}
 			},
 			"drainsLife" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"val" : 50,
 				"subtype" : "lifeDrain",
 				"addInfo" : {}

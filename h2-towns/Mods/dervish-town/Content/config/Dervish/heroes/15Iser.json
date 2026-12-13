@@ -40,7 +40,7 @@
 			"name" : "伊瑟",
 			"biography" : "人们对这位英雄知之甚少。",
 			"specialty" : {
-				"description" : "使用疗伤魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
+				"description" : "疗伤效果随英雄等级和目标生物等级而提升。",
 				"tooltip" : "疗伤",
 				"name" : "疗伤"
 			}
@@ -49,13 +49,7 @@
 			"cure"
 		],
 		"specialty" : {
-			"bonuses" : {
-				"weakness" : {
-					"addInfo" : 0,
-					"subtype" : "spell.cure",
-					"type" : "SPECIAL_PECULIAR_ENCHANT"
-				}
-			}
+			"spellScalingPercentage" : "cure"
 		}
 	}
 }
