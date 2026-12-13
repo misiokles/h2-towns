@@ -2,7 +2,9 @@
 	"h2deMagic" : {
 		"name" : "苦修士",
 		"description" : "{XX}\n种族阵营： XX，XX\n种族地形： XX\n所在地： XX大陆-XX王国\n补充中。",
-		"nativeTerrain" : [ "sand" ],
+		"nativeTerrain" : [
+			"sand"
+		],
 		"boat" : "boatCastle",
 		"alignment" : "neutral",
 		"creatureBackground" : {

@@ -6,7 +6,9 @@
 			"120px" : "warlock/creature-bg-120px",
 			"130px" : "warlock/creature-bg-130px"
 		},
-		"nativeTerrain" : [ "dirt" ],
+		"nativeTerrain" : [
+			"dirt"
+		],
 		"boat" : "boatCastle",
 		"alignment" : "evil",
 

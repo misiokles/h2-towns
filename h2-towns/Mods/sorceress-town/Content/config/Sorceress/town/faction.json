@@ -2,7 +2,9 @@
 	"h2sorceress" : {
 		"name" : "女巫",
 		"description" : "{XX}\n种族阵营： XX，XX\n种族地形： XX\n所在地： XX大陆-XX王国\n补充中。",
-		"nativeTerrain" : [ "grass" ],
+		"nativeTerrain" : [
+			"grass"
+		],
 		"boat" : "boatCastle",
 		"alignment" : "neutral",
 		"creatureBackground" : {

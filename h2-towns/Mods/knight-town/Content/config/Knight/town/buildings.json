@@ -233,7 +233,12 @@
 						"wood" : 20,
 						"gold" : 2000
 					},
-					"bonuses" : [ { "type" : "MORALE", "val" : 2 } ],
+					"bonuses" : [
+						{
+							"type" : "MORALE",
+							"val" : 2
+						}
+					],
 					"requires" : [
 						"mageGuild1"
 					]
